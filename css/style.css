@@ -1,0 +1,199 @@
+/* ../css/style.css */
+
+/* Reset nhẹ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container chung */
+.container {
+  width: 960px;
+  margin: 18px auto;
+  font-family: "Times New Roman", serif;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  overflow: visible;
+}
+
+/* HEADER - menu trên cùng */
+header .menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: #ffffff;
+}
+
+header .logo {
+  height: 44px;
+  display: block;
+}
+
+/* Navigation */
+header nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+header nav a {
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  color: #222;
+  padding: 6px 8px;
+}
+header nav a:hover {
+  color: #0463b0;
+  background: rgba(4,99,176,0.06);
+  border-radius: 4px;
+}
+
+/* Ảnh header lớn */
+.header-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+/* CONTENT LAYOUT: section bên trái (60%) - aside bên phải (35%) */
+section {
+  float: left;
+  width: 60%;
+  padding: 22px;
+}
+
+aside {
+  float: right;
+  width: 35%;
+  padding: 22px;
+}
+
+/* đảm bảo container clear float */
+.container::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Box form liên hệ */
+.contact-box {
+  background: #f5fbff;
+  border: 1px solid #dceefb;
+  padding: 18px;
+  border-radius: 6px;
+}
+
+.contact-box h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #033351;
+}
+
+.contact-box p {
+  margin-bottom: 14px;
+  color: #333;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+/* Form */
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+.form-row input {
+  flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cfcfcf;
+  margin-bottom: 10px;
+  font-family: "Times New Roman", serif;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Nút gửi */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #0463b0;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.submit-btn:hover {
+  background: #024978;
+}
+
+/* ASIDE: các job box và ảnh map */
+.job {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.job img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.job span {
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.map {
+  width: 100%;
+  display: block;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* FOOTER */
+footer {
+  clear: both;
+  background: #012f61;
+  color: #fff;
+  padding: 14px 18px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+/* Responsive nhỏ: stack vertical */
+@media (max-width: 980px) {
+  .container { width: 95%; }
+  section, aside { float: none; width: 100%; padding: 14px; }
+  header .header-img { height: 180px; }
+  header nav { gap: 10px; font-size: 14px; }
+}
